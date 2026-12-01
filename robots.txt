@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://kubobeem.f5.si/sitemap.xml
