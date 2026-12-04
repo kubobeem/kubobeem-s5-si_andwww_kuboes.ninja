@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 / kubobeem.f5.si</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main style="max-width:42rem;margin:2rem auto;padding:0 1rem;text-align:center">
+  <h1 id="title">404</h1>
+  <p><img id="cat" src="https://http.cat/404" alt="HTTP Cat" style="max-width:100%;height:auto"></p>
+  <p>ページが見つかりません。</p>
+  <p><a href="/">トップへ戻る</a></p>
+</main>
+<script>
+  var code = new URLSearchParams(location.search).get("code") || "404";
+  if (/^\d{3}$/.test(code)) {
+    document.getElementById("cat").src = "https://http.cat/" + code;
+    document.getElementById("title").textContent = code;
+    document.title = code + " / kubobeem.f5.si";
+  }
+</script>
+</body>
+</html>
